@@ -14,6 +14,6 @@ Entra ID.<br />
 <img width="1909" height="869" alt="Screenshot 2026-09-03 185938" src="https://github.com/user-attachments/assets/f1cfc60d-26fd-4068-b77a-2d32fa50c593" />
 </p>
 <p>
-Sign-In Logs of myself to demonstrate my own sign-in activity.
+Sign-in log entries reviewed to verify authentication activity.
 </p>
 <br />
